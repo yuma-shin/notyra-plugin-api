@@ -13,9 +13,9 @@
   "bugs": {
     "url": "https://github.com/yuma-shin/notyra-plugin-api/issues"
   },
-  "packageManager": "pnpm@12.16.0",
+  "packageManager": "pnpm@12.27.0",
   "engines": {
-    "node": ">=24.22.2"
+    "node": ">=26.14.0"
   },
   "files": [
     "*.d.ts",
@@ -44,23 +44,23 @@
     "prepack": "pnpm build && pnpm test"
   },
   "dependencies": {
-    "semver": "7.8.5"
+    "semver": "7.8.6"
   },
   "peerDependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@codemirror/state": "^6.7.6",
-    "@codemirror/view": "^6.43.15",
+    "@codemirror/view": "^6.44.2",
     "@codemirror/language": "^6.13.1",
-    "@codemirror/commands": "^6.11.1",
+    "@codemirror/commands": "^6.11.2",
     "@lezer/highlight": "^1.2.5"
   },
   "devDependencies": {
     "typescript": "7.0.2",
     "@types/semver": "7.8.0",
-    "@types/node": "26.6.5"
+    "@types/node": "26.6.11"
   },
   "publishConfig": {
     "access": "public",
